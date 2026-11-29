@@ -1,0 +1,64 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    border: 0px;
+    background-color: black;
+    color: #1ED760;
+
+}
+
+@font-face {
+    font-family: "Rubik";
+    src: url("../assets/fonts/Rubik/Rubik-Italic-VariableFont_wght.ttf");
+}
+
+.mainCont {
+    margin: 55px 35px;
+    font-weight: 700;
+    font-style: Bold;
+}
+
+.logo {
+    width: 140px;
+    height: 44px;
+}
+
+.heroCont {
+    margin-top: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+}
+
+.iconsCont {
+    border: 1px solid #1ED760;
+    border-radius: 16px;
+    padding: 16px 8px;
+    display: flex;
+    gap: 18px;
+}
+
+h1 {
+    font-style: Bold;
+    font-size: 64px;
+    text-align: center;
+}
+
+p {
+    font-style: Bold;
+    font-size: 32px;
+}
+
+.Logo1 {
+    width: 98px;
+    height: 98px;
+}
+
+.Logo1_b {
+    height: 106px;
+    width: 98px;
+    /* height: auto; */
+}
