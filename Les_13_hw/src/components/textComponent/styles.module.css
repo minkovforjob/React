@@ -1,0 +1,11 @@
+h2 {
+    color: rgb(169, 42, 112);
+}
+
+button {
+    font-size: 18px;
+    color: black;
+    background-color: rgb(201, 115, 162);
+    width: 200px;
+    height: 30px;
+}
