@@ -2,7 +2,7 @@ import GlobalContext from "../../context";
 import { useContext } from "react";
 import { useForm } from "react-hook-form";
 
-// import styles from "./styles.module.css";
+import styles from "./styles.module.css";
 
 function PostNew() {
     const { addPost } = useContext(GlobalContext);
@@ -19,8 +19,8 @@ function PostNew() {
         reset();
     }
     return (
-        <form onSubmit={handleSubmit(onSubmit)}>
-            <h3>Новый пост</h3>
+        <form className={styles.cont} onSubmit={handleSubmit(onSubmit)}>
+            <h2>Новый пост</h2>
             <input
                 placeholder="Заголовок"
                 {...register("title", {

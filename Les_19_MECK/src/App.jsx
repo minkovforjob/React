@@ -4,8 +4,8 @@ import Header from './components/header';
 import Hero from './components/hero';
 function App() {
   return (
-    <div>
-      <h1>App</h1>
+    <div className='mainCont'>
+      {/* <h1>App</h1> */}
       <Header />
       <Hero />
     </div>

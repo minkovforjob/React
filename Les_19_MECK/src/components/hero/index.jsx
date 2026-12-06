@@ -6,7 +6,7 @@ import PostNew from "../postNew";
 function Hero() {
     return (
         <div>
-            <h2>Hero</h2>
+            {/* <h2>Hero</h2> */}
             <CustomProvider>
                 <PostList />
                 <PostNew />

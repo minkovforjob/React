@@ -31,12 +31,36 @@ function CustomProvider({ children }) {
         }
     }
 
+    async function deletePost(id) {
+
+        console.log("function deletePost");
+        try {
+            await axios.delete(BASE_URL + `/posts/${id}`);
+            await getPosts();
+        } catch (error) {
+            console.error(error);
+            throw error;
+        }
+    }
+
+    //     async function deletePost(id) {
+    //     try {
+    //         await axios.delete(`${BASE_URL}/posts/${id}`);
+    //         await getPosts();
+    //     } catch (error) {
+    //         console.error(error);
+    //         throw error;
+    //     }
+    // }
+
+
     useEffect(() => {
         getPosts();
     }, []);
+
     console.log("Provider");
     return (
-        <GlobalContext.Provider value={{ posts, addPost }}>
+        <GlobalContext.Provider value={{ posts, addPost, deletePost }}>
             <div className={styles.cont}>
                 {children}
             </div>
