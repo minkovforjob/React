@@ -1,0 +1,14 @@
+.cont {
+    display: flex;
+    gap: 30px;
+}
+
+.cont> :first-child {
+    flex: 2;
+    min-width: 0;
+}
+
+.cont> :last-child {
+    flex: 1;
+    min-width: 0;
+}
