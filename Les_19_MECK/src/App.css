@@ -1,14 +1,33 @@
+:root {
+    --wine: #56121f;
+    --plum: #913d5e;
+    --sand: #f3c385;
+    --lime: #b1b459;
+    --olive: #464701;
+}
+
 * {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--sand);
+    color: var(--wine);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+ul {
+    list-style: none;
     margin: 0;
     padding: 0;
 }
 
-h2 {
-    margin-top: 30px;
-    text-align: center;
+h3,
+p {
+    margin: 0;
 }
 
-.mainCont {
-    padding-left: 30px;
-    padding-right: 30px;
+button {
+    font-family: inherit;
 }

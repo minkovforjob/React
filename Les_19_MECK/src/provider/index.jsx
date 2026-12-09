@@ -43,17 +43,6 @@ function CustomProvider({ children }) {
         }
     }
 
-    //     async function deletePost(id) {
-    //     try {
-    //         await axios.delete(`${BASE_URL}/posts/${id}`);
-    //         await getPosts();
-    //     } catch (error) {
-    //         console.error(error);
-    //         throw error;
-    //     }
-    // }
-
-
     useEffect(() => {
         getPosts();
     }, []);
@@ -69,11 +58,3 @@ function CustomProvider({ children }) {
 }
 export default CustomProvider;
 
-
-// [
-//   {
-//     "title": "Hello",
-//     "text": "description",
-//     "id": "1"
-//   },
-// ]  

@@ -12,7 +12,7 @@ function PostList() {
 
     return (
         <div className={styles.contLi}>
-            <h2>Список постов</h2>
+            {/* <h2>Список постов</h2> */}
             <ul>
                 {posts.map((el) => {
                     return (

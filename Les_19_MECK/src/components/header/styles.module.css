@@ -1,6 +1,6 @@
 .cont {
     padding: 20px;
-    background-color: rgb(164, 184, 122);
+    background: var(--olive);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -18,6 +18,6 @@
 
 .mMenu a {
     text-decoration: none;
-    color: black;
+    color: var(--lime);
     font-size: 20px;
 }
