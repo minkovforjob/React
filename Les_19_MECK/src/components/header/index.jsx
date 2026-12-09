@@ -7,7 +7,7 @@ function Header() {
         <div className={styles.cont}>
             <img className={styles.logo} src={logo} alt="Logo" />
             <nav className={styles.mMenu}>
-                {mMenu.map((item, index) => (
+                {mMenu.map((item) => (
                     <a href="#">{item}</a>))}
             </nav>
         </div>

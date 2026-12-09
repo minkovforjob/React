@@ -1,4 +1,3 @@
-// import CustomProvider from "./components/provider";
 import CustomProvider from "../../provider";
 // import styles from "./styles.module.css";
 import PostList from "../postsList";
@@ -11,7 +10,6 @@ function Hero() {
                 <PostList />
                 <PostNew />
             </CustomProvider>
-
         </div >
     );
 }

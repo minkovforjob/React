@@ -30,4 +30,12 @@ p {
 
 button {
     font-family: inherit;
+
+    padding: 6px 14px;
+    background: var(--plum);
+    color: var(--sand);
+    border: none;
+    border-radius: 6px;
+    transition: background 0.15s ease, color 0.15s ease;
+
 }

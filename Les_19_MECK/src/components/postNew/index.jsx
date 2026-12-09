@@ -18,6 +18,7 @@ function PostNew() {
         await addPost(data);
         reset();
     }
+    console.log("PostNew");
     return (
         <form className={styles.cont} onSubmit={handleSubmit(onSubmit)}>
             <h2>Новый пост</h2>
@@ -43,10 +44,7 @@ function PostNew() {
             />
             {errors.text && <p>{errors.text.message}</p>}
             <button type="submit">Опубликовать</button>
-
         </form >
-
-
     );
 }
 export default PostNew;
@@ -54,10 +52,3 @@ export default PostNew;
 
 
 
-// function handleSubmit(event) {
-//     event.preventDefault();
-//     const title = event.target.title.value;
-//     const text = event.target.text.value;
-
-//     addPost({ title, text });
-// }

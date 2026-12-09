@@ -7,7 +7,7 @@ import userIcon from "../../assets/icons/UserIcon.svg";
 function PostItem({ id, title, text }) {
     const { deletePost } = useContext(GlobalContext);
     return (
-        <li className={styles.contLi}>
+        <li className={styles.contLi} key={id}>
             <img className={styles.userIcon} src={userIcon} alt="userIcon" />
             <div>
                 <h3>{title}</h3>
