@@ -1,0 +1,16 @@
+.cont {
+    width: 700px;
+    padding: 40px;
+    background-color: #430357;
+    color: #d0bed5;
+    border-radius: 10px 10px 0 0;
+    box-sizing: border-box;
+}
+
+.cont h1 {
+    margin: 0 0 10px;
+}
+
+.cont p {
+    margin: 4px 0;
+}

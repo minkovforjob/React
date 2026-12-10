@@ -1,0 +1,46 @@
+.cont {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 700px;
+    padding: 40px;
+    background-color: #a799ab;
+    border-radius: 0 0 10px 10px;
+    box-sizing: border-box;
+}
+
+.seat {
+    width: 60px;
+    height: 50px;
+    border: 3px solid transparent;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+/* свободное */
+.clUnSelected {
+    background-color: #6E022F;
+    color: #c784a0;
+}
+
+.clUnSelected:hover {
+    background-color: #6E022F;
+    color: #c784a0;
+}
+
+/* выбрано мной */
+.clSelected {
+    background-color: #82073a;
+    color: #e0b7cb;
+
+    border-color: #C40361;
+}
+
+/* занято */
+.clTaken {
+    background-color: #bdbdbd;
+    color: #757575;
+    cursor: not-allowed;
+}
