@@ -4,9 +4,12 @@ function SeatSelector({ seats, handleSeatClick }) {
     return (
         <div className={styles.cont}>
             {seats.map((el) => {
+                /** раскрашиваем места */
                 let stateClass = styles.clUnSelected;
+                /* занято */
                 if (el.isTaken) {
                     stateClass = styles.clTaken;
+                    /* выбрано мной */
                 } else if (el.isSelected) {
                     stateClass = styles.clSelected;
                 }

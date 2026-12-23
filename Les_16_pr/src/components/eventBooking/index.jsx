@@ -21,6 +21,7 @@ const initialSeats = [
     { id: "1I", isTaken: false, isSelected: false },
 ];
 function EventBooking() {
+    const [seats, setSeats] = useState(initialSeats);
 
     function handleSeatClick(id) {
         setSeats(seats.map((el) => {
@@ -33,7 +34,7 @@ function EventBooking() {
         ))
     }
 
-    const [seats, setSeats] = useState(initialSeats);
+
     return (
         <div className={styles.cont}>
             <EventDetails objEvent={objEvent} />

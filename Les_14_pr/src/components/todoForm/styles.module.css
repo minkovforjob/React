@@ -1,0 +1,17 @@
+.contForm {
+    margin: 10px;
+}
+
+.btn {
+    background-color: #9FA4CD;
+}
+
+.inp_form {
+    width: 300px;
+}
+
+.inp_form,
+.btn {
+    font-size: 16px;
+    padding: 10px;
+}
